@@ -16,6 +16,11 @@ Example of how to use Linux roles: https://github.com/codeforamerica/cfa-data-pl
 * Terraform won’t be anything more than api calls to the providers
 * Anything we have to start shelling out we’ll start using ansible
 
+Why terraform
+- it's like cloudformation but works across providers
+- Amazon provides a 1st party Terraform provider for AWS
+- You describe the resources that you want terraform will manage transitions (creating and deleting resources) for you
+
 ### AWS 
 
 * Start with a fresh root account for “production”.
