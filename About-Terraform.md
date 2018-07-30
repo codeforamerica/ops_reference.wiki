@@ -1,4 +1,6 @@
-Key concepts
+Terraform documentation can walk you through these: https://www.terraform.io/intro/getting-started/build.html
+
+## Key concepts
 
 - Terraform as **configuration** describes the resources and infrastructure that runs your code. For example, within AWS, it would describe security groups, EC2 instances, etc.
 - The **`terraform` CLI** is a command-line application creates a **plan** for modifying infrastructure to match the configuration that can you can then **apply** to make those changes.
